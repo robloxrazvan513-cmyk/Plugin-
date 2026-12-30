@@ -36,7 +36,7 @@ import java.util.UUID;
 public final class HunterMOTD {
     private static final MiniMessage MINI = MiniMessage.miniMessage();
     private static final LegacyComponentSerializer LEGACY =
-        LegacyComponentSerializer.legacySection().hexColors();
+        LegacyComponentSerializer.builder().character('§').hexColors().build();
 
     private final ProxyServer server;
     private final Logger logger;
