@@ -1,0 +1,15 @@
+# HunterMOTD - edit these values, then run /huntermotd reload
+motd-line-1: '<gradient:#ff3b3b:#ff9900><bold>HUNTER NETWORK</bold></gradient> <dark_gray>|</dark_gray> <white>SMP</white> <red><bold>PVP</bold></red> <gray>[1.21.x]</gray>'
+motd-line-2: '<gray>▸</gray> <gold>TikTok:</gold> <white>@tiktokul_tau</white> <dark_gray>•</dark_gray> <aqua>Discord:</aqua> <underlined>discord.gg/jrATFBb6hJ</underlined>'
+
+# Each item becomes one sample-player row in the Java server-list hover.
+# MiniMessage is converted to legacy formatting codes before being sent.
+hover-lines:
+  - '<gradient:#ff3b3b:#ff9900><bold>HUNTER NETWORK</bold></gradient> <dark_gray>|</dark_gray> <gray>1.21.x</gray>'
+  - ''
+  - '<gold><bold>Server Links:</bold></gold>'
+  - '<gray>→</gray> <aqua>Discord:</aqua> <white>discord.gg/jrATFBb6hJ</white>'
+  - '<gray>→</gray> <light_purple>TikTok:</light_purple> <white>@tiktokul_tau</white>'
+  - '<gray>→</gray> <yellow>Mode:</yellow> <white>SMP • PVP</white>'
+  - ''
+  - '<dark_gray>Apasă Connect pentru a intra!</dark_gray>'
