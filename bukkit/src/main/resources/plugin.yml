@@ -1,0 +1,15 @@
+name: HunterMOTD
+version: 1.0.0
+main: ro.hunternetwork.huntermotd.bukkit.HunterMOTDBukkit
+api-version: '1.13'
+author: Hunter Network
+description: Configurable server-list MOTD for Spigot, Paper and Purpur
+commands:
+  huntermotd:
+    description: Reload HunterMOTD configuration
+    usage: /huntermotd reload
+    permission: huntermotd.reload
+permissions:
+  huntermotd.reload:
+    description: Allows reloading HunterMOTD
+    default: op
